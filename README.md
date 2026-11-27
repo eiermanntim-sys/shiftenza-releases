@@ -1,7 +1,7 @@
-# BoostFlex – Offizielle Releases
-Boostflex Enterprise Tools - Releases
+# Shiftenza – Offizielle Releases
+Shiftenza Enterprise Tools - Releases
 
-Dieses Repository dient ausschließlich der Bereitstellung fertig gebauter Programmversionen (Binaries/ZIP-Pakete) von **BoostFlex**. Der Quellcode wird in einem separaten, privaten Repository verwaltet.
+Dieses Repository dient ausschließlich der Bereitstellung fertig gebauter Programmversionen (Binaries/ZIP-Pakete) von **Shiftenza**. Der Quellcode wird in einem separaten, privaten Repository verwaltet.
 
 ## 📥 Download
 
